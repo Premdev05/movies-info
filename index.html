@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Info</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Search Section -->
+    <header>
+        <div class="header-container">
+            <h1>🎬 Movie Info</h1>
+            <p>Search using Movie Database API</p>
+            
+            <div class="search-box">
+                <input type="text" id="movie-input" placeholder="Enter movie or character name (e.g., Titanic, Tony Stark)...">
+                <button id="search-btn">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Results Display -->
+    <main class="container">
+        <div id="loading" class="hidden">Searching the archives...</div>
+        <div id="error-message" class="hidden"></div>
+        <section id="movies-grid" class="movies-grid">
+            <!-- Dynamic Card insertion -->
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
